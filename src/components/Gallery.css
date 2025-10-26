@@ -1,0 +1,81 @@
+.gallery-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Buttons */
+.gallery-button{
+    background: black;
+    font-size: 25px;
+    color: white;
+    border: none;
+    padding: 11px 35px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-image-button,
+.arrow-button {
+  background: gray;
+  color:white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 22px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.gallery-button:hover,
+.add-image-button:hover,
+.arrow-button:hover {
+  background:rgb(107, 106, 106);
+}
+
+
+.thumbnail-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: hidden;
+  gap: 16px;
+  margin-top: 20px;
+  padding-bottom: 10px;
+}
+
+.thumbnail-item {
+  flex: 0 0 calc(33.333% - 10.7px);
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.thumbnail-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumbnail-item.active {
+  outline: 3px solid #007bff;
+  transform: scale(1.05);
+}
